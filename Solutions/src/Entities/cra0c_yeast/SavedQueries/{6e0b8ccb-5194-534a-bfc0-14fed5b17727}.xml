@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{6e0b8ccb-5194-534a-bfc0-14fed5b17727}</savedqueryid>
+    <layoutxml><grid name="resultset" jump="cra0c_name" select="1" icon="1" preview="1"><row name="result" id="cra0c_yeastid">
+      <cell name="cra0c_name" width="160" /><cell name="cra0c_feature" width="160" />
+    </row></grid></layoutxml>
+    <querytype>0</querytype>
+    <fetchxml><fetch version="1.0" mapping="logical"><entity name="cra0c_yeast">
+      <attribute name="cra0c_yeastid" /><attribute name="cra0c_name" /><attribute name="cra0c_feature" />
+      <filter type="and"><condition attribute="statecode" operator="eq" value="0" /></filter>
+      <order attribute="cra0c_name" descending="false" />
+    </entity></fetch></fetchxml>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <LocalizedNames><LocalizedName description="アクティブなYeasts" languagecode="1041" /></LocalizedNames>
+  </savedquery>
+</savedqueries>

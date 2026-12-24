@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{00613946-ba0a-5d39-818c-98cbb9d6c973}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{3b183859-9e23-5356-86fc-188f60f9cfb2}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{3657e6bc-4b69-5797-bfe7-6b993da34aa7}" name="General"><labels><label description="全般" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{99d291ba-6ed9-51c5-b5fe-7ea2a486c62c}"><labels><label description="Name" languagecode="1041" /></labels><control id="cra0c_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_name" /></cell></row>
+<row><cell id="{95a32d01-0b46-5e31-9dff-f25307023a61}"><labels><label description="NameKana" languagecode="1041" /></labels><control id="cra0c_namekana" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_namekana" /></cell></row>
+<row><cell id="{c30476d7-f774-5f00-938e-34281efca28a}"><labels><label description="NameEnglish" languagecode="1041" /></labels><control id="cra0c_nameenglish" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_nameenglish" /></cell></row>
+<row><cell id="{0df64741-d69d-5fad-a155-bd5354456db6}"><labels><label description="Brand" languagecode="1041" /></labels><control id="cra0c_brand" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="cra0c_brand" /></cell></row>
+<row><cell id="{473e54c2-391c-5356-98ab-ad1039cc220d}"><labels><label description="SakeType" languagecode="1041" /></labels><control id="cra0c_saketype" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="cra0c_saketype" /></cell></row>
+<row><cell id="{b0b99f73-1814-5360-a623-39ac1375f0ec}"><labels><label description="AlcoholContent" languagecode="1041" /></labels><control id="cra0c_alcoholcontent" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_alcoholcontent" /></cell></row>
+<row><cell id="{9b1c141d-7c4a-5150-9cac-6c4757200b5e}"><labels><label description="PolishedRiceRatio" languagecode="1041" /></labels><control id="cra0c_polishedriceratio" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_polishedriceratio" /></cell></row>
+<row><cell id="{df032505-c922-5eb3-9e37-666de3008a92}"><labels><label description="SakeMeterValue" languagecode="1041" /></labels><control id="cra0c_sakemetervalue" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_sakemetervalue" /></cell></row>
+<row><cell id="{296fc4b0-ab08-5864-a801-e887e76efc5d}"><labels><label description="AminoAcidContent" languagecode="1041" /></labels><control id="cra0c_aminoacidcontent" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_aminoacidcontent" /></cell></row>
+<row><cell id="{81c7561e-fde8-57c4-9b25-88c8a1d9a277}"><labels><label description="Acidity" languagecode="1041" /></labels><control id="cra0c_acidity" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_acidity" /></cell></row>
+<row><cell id="{ea34413a-8e67-5fcb-8371-2db0f6e34435}"><labels><label description="Fragrance" languagecode="1041" /></labels><control id="cra0c_fragrance" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_fragrance" /></cell></row>
+<row><cell id="{17601299-392a-5f5d-a2c5-33780d84532b}"><labels><label description="Yeast" languagecode="1041" /></labels><control id="cra0c_yeast" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="cra0c_yeast" /></cell></row>
+<row><cell id="{87572087-42b6-54d0-90ed-325cc914eba6}"><labels><label description="Website" languagecode="1041" /></labels><control id="cra0c_website" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_website" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>

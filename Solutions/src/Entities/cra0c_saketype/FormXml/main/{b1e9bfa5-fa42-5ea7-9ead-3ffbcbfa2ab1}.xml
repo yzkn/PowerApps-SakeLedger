@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{b1e9bfa5-fa42-5ea7-9ead-3ffbcbfa2ab1}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{df280018-f129-5416-a00b-b98cecebd23d}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{4d596823-7b7c-5968-a1a4-31014baa6e09}" name="General"><labels><label description="全般" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{88d3aead-d47d-5638-a86b-f3f72c86587d}"><labels><label description="Name" languagecode="1041" /></labels><control id="cra0c_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_name" /></cell></row>
+<row><cell id="{054f60a1-89c5-5d28-a2e5-6bec60ad34f3}"><labels><label description="Material" languagecode="1041" /></labels><control id="cra0c_material" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_material" /></cell></row>
+<row><cell id="{8562ed54-a63f-5f2a-a44a-4e8e918ac24c}"><labels><label description="PolishedRiceRate" languagecode="1041" /></labels><control id="cra0c_polishedricerate" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_polishedricerate" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>

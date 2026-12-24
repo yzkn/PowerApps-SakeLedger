@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{08a2d6e2-aca0-5acb-90cb-c75c4b3657f5}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{102d3110-9cc9-515c-ba18-0cf32d78a63e}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{0f12d3f0-ed1b-55db-8258-e294c3523c1d}" name="General"><labels><label description="全般" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{daca8d35-2a50-5065-859a-5fa9e2ab0f8f}"><labels><label description="Name" languagecode="1041" /></labels><control id="cra0c_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_name" /></cell></row>
+<row><cell id="{73bfd43b-9537-567e-b5e8-0017c5278c90}"><labels><label description="NameKana" languagecode="1041" /></labels><control id="cra0c_namekana" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_namekana" /></cell></row>
+<row><cell id="{f8e2ae12-1709-5b8f-904a-f7ae20e863cc}"><labels><label description="PostalCode" languagecode="1041" /></labels><control id="cra0c_postalcode" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_postalcode" /></cell></row>
+<row><cell id="{8f47397c-e2d9-52d0-a0f7-dfd49c0f3c1d}"><labels><label description="Prefecture" languagecode="1041" /></labels><control id="cra0c_prefecture" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="cra0c_prefecture" /></cell></row>
+<row><cell id="{4fb37f47-4e18-5831-bac6-0cbde154db85}"><labels><label description="Address_CityTownStreet" languagecode="1041" /></labels><control id="cra0c_address_citytownstreet" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_address_citytownstreet" /></cell></row>
+<row><cell id="{362b4549-b550-5298-a3ef-4e52595bf36d}"><labels><label description="Tel" languagecode="1041" /></labels><control id="cra0c_tel" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_tel" /></cell></row>
+<row><cell id="{5d336b55-c09e-5daf-b245-723658766ad9}"><labels><label description="Fax" languagecode="1041" /></labels><control id="cra0c_fax" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_fax" /></cell></row>
+<row><cell id="{8914a127-9a5a-550c-8f62-b656df7e5d7d}"><labels><label description="Mail" languagecode="1041" /></labels><control id="cra0c_mail" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_mail" /></cell></row>
+<row><cell id="{681288f2-c522-5b78-892f-255cbc38dc8d}"><labels><label description="Website" languagecode="1041" /></labels><control id="cra0c_website" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_website" /></cell></row>
+<row><cell id="{aff811ba-54d3-543e-94af-ee4ea80ffa61}"><labels><label description="DataSource" languagecode="1041" /></labels><control id="cra0c_datasource" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_datasource" /></cell></row>
+<row><cell id="{4a54c5cb-848d-5222-ab9c-28ab3e99375f}"><labels><label description="EstablishedIn" languagecode="1041" /></labels><control id="cra0c_establishedin" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_establishedin" /></cell></row>
+<row><cell id="{26169b92-db73-58eb-b13a-c4216f2077c8}"><labels><label description="FoundedIn" languagecode="1041" /></labels><control id="cra0c_foundedin" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_foundedin" /></cell></row>
+<row><cell id="{f0d9474e-508c-5c4d-8a9a-6021fe117678}"><labels><label description="ClosedIn" languagecode="1041" /></labels><control id="cra0c_closedin" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_closedin" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>

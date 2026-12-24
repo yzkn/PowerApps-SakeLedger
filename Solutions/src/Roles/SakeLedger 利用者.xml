@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Role id="{88ab8937-73f9-5bbd-9f7a-3f317f6b21a9}" name="SakeLedger 利用者" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsCustomizable>1</IsCustomizable>
+  <IsAutoAssigned>0</IsAutoAssigned>
+  <RolePrivileges>
+    <RolePrivilege name="prvAppendTocra0c_brand" level="Global" />
+    <RolePrivilege name="prvAppendTocra0c_kura" level="Global" />
+    <RolePrivilege name="prvAppendTocra0c_prefecture" level="Global" />
+    <RolePrivilege name="prvAppendTocra0c_sake" level="Global" />
+    <RolePrivilege name="prvAppendTocra0c_saketype" level="Global" />
+    <RolePrivilege name="prvAppendTocra0c_yeast" level="Global" />
+    <RolePrivilege name="prvAppendcra0c_brand" level="Global" />
+    <RolePrivilege name="prvAppendcra0c_kura" level="Global" />
+    <RolePrivilege name="prvAppendcra0c_sake" level="Global" />
+    <RolePrivilege name="prvCreatecra0c_brand" level="Global" />
+    <RolePrivilege name="prvCreatecra0c_kura" level="Global" />
+    <RolePrivilege name="prvCreatecra0c_sake" level="Global" />
+    <RolePrivilege name="prvDeletecra0c_brand" level="Global" />
+    <RolePrivilege name="prvDeletecra0c_kura" level="Global" />
+    <RolePrivilege name="prvDeletecra0c_sake" level="Global" />
+    <RolePrivilege name="prvReadcra0c_brand" level="Global" />
+    <RolePrivilege name="prvReadcra0c_kura" level="Global" />
+    <RolePrivilege name="prvReadcra0c_prefecture" level="Global" />
+    <RolePrivilege name="prvReadcra0c_sake" level="Global" />
+    <RolePrivilege name="prvReadcra0c_saketype" level="Global" />
+    <RolePrivilege name="prvReadcra0c_yeast" level="Global" />
+    <RolePrivilege name="prvWritecra0c_brand" level="Global" />
+    <RolePrivilege name="prvWritecra0c_kura" level="Global" />
+    <RolePrivilege name="prvWritecra0c_sake" level="Global" />
+  </RolePrivileges>
+</Role>
