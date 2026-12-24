@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{a53b007c-2ce9-530e-bb7a-491966909990}</formid>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs><tab verticallayout="true" id="{e70e989e-9b09-5526-9cf5-7f9a46601156}" IsUserDefined="1"><labels><label description="全般" languagecode="1041" /></labels>
+        <columns><column width="100%"><sections><section showlabel="true" showbar="false" IsUserDefined="0" id="{0cd26edf-b599-57f7-9991-1c5ca3ebae60}" name="General"><labels><label description="全般" languagecode="1041" /></labels>
+        <rows>
+<row><cell id="{45856a7b-dacf-52d2-81a0-47288f8f6c05}"><labels><label description="Name" languagecode="1041" /></labels><control id="cra0c_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="cra0c_name" /></cell></row>
+<row><cell id="{d85b04c0-54e4-53f4-bd58-eff7c6a70c6b}"><labels><label description="Kura" languagecode="1041" /></labels><control id="cra0c_kura" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="cra0c_kura" /></cell></row>
+</rows></section></sections></column></columns></tab></tabs>
+      <DisplayConditions Order="0" FallbackForm="true"><Everyone /></DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames><LocalizedName description="情報" languagecode="1041" /></LocalizedNames>
+  </systemform>
+</forms>

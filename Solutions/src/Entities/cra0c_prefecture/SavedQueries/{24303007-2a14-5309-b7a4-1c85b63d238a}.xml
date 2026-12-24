@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{24303007-2a14-5309-b7a4-1c85b63d238a}</savedqueryid>
+    <layoutxml><grid name="resultset" jump="cra0c_name" select="1" icon="1" preview="1"><row name="result" id="cra0c_prefectureid">
+      <cell name="cra0c_name" width="160" /><cell name="cra0c_prefcode" width="160" />
+    </row></grid></layoutxml>
+    <querytype>0</querytype>
+    <fetchxml><fetch version="1.0" mapping="logical"><entity name="cra0c_prefecture">
+      <attribute name="cra0c_prefectureid" /><attribute name="cra0c_name" /><attribute name="cra0c_prefcode" />
+      <filter type="and"><condition attribute="statecode" operator="eq" value="0" /></filter>
+      <order attribute="cra0c_prefcode" descending="false" />
+    </entity></fetch></fetchxml>
+    <IntroducedVersion>1.1.0.0</IntroducedVersion>
+    <LocalizedNames><LocalizedName description="アクティブなPrefectures" languagecode="1041" /></LocalizedNames>
+  </savedquery>
+</savedqueries>
